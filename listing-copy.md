@@ -19,7 +19,7 @@ You're not imagining it. And you're not alone.
 
 It's part letter, part guide, part journal. Each chapter opens with a heartfelt letter written for the moments you need it most: the sleepless 3 a.m. hours, the foggy days, the tears and the rage, the mirror moments. Then it gently explains what's happening in plain language and gives you a page that's yours to fill.
 
-**Inside the 56-page PDF:**
+**Inside the 57-page PDF:**
 - 11 heartfelt letters for the hardest moments
 - 10 chapters of gentle, plain-language guidance, drawn from trusted sources like The Menopause Society and the NHS
 - A "Things I thought were just me" symptom checklist
@@ -37,4 +37,4 @@ It's part letter, part guide, part journal. Each chapter opens with a heartfelt 
 *Please note: this book is for comfort, information and preparation. It is not medical advice and does not replace care from your doctor.*
 
 ## Short summary (if the platform asks for one)
-Heartfelt letters, plain-language guidance and printable tools for women going through perimenopause and menopause. 56-page PDF, instant download.
+Heartfelt letters, plain-language guidance and printable tools for women going through perimenopause and menopause. 57-page PDF, instant download.

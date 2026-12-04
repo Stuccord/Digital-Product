@@ -1,6 +1,6 @@
 # Dear You, in the Middle of the Change: sales website
 
-The sales page for *Dear You, in the Middle of the Change: Letters and Tools for Menopause*, a 56-page digital companion published by **Dear You Press**.
+The sales page for *Dear You, in the Middle of the Change: Letters and Tools for Menopause*, a 57-page digital companion published by **Dear You Press**.
 
 **Buy the book:** https://selar.com/3397i118h1
 
