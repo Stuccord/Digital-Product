@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dear You, in the Middle of the Change · A Gentle Companion Through Menopause</title>
+<meta name="description" content="A 56-page PDF of heartfelt letters, plain-language explanations and practical tools for women going through perimenopause and menopause. Instant download.">
+<meta property="og:title" content="Dear You, in the Middle of the Change">
+<meta property="og:description" content="Letters and tools for menopause. For every woman who has felt unprepared, unheard, or unlike herself.">
+<meta property="og:image" content="images/cover.jpg">
+<meta property="og:type" content="product">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lora:ital@0;1&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #FBF7F2; --blush: #F6E9E3; --blush-2: #E9DCD4; --sage: #8FA89B; --sage-lt: #DCE5DE;
+    --deep: #4E6B5E; --rose: #C98B86; --rose-dk: #B4736E; --ink: #3E3440; --muted: #6C6170; --line: #EADDD7;
+    --serif: 'Cormorant Garamond', Georgia, serif; --sans: 'Nunito Sans', system-ui, sans-serif;
+    --letter: 'Lora', Georgia, serif; --script: 'Allura', cursive;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--cream); font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; display: block; }
+  a { color: var(--deep); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  .narrow { max-width: 760px; margin: 0 auto; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.1; margin: 0; color: var(--ink); }
+  h2 { font-size: clamp(34px, 4.6vw, 50px); margin-bottom: 18px; }
+  h3 { font-size: 25px; font-weight: 600; }
+  .eyebrow { font-size: 12px; font-weight: 800; letter-spacing: .26em; text-transform: uppercase; color: var(--rose); display: block; margin-bottom: 14px; }
+  .lead { font-family: var(--serif); font-style: italic; font-size: clamp(20px, 2.4vw, 25px); line-height: 1.45; color: #5B4F5C; }
+  section { padding: 96px 0; }
+  .center { text-align: center; }
+
+  /* buttons */
+  .btn { display: inline-flex; align-items: center; gap: 10px; background: var(--deep); color: #fff; text-decoration: none; font-weight: 700;
+         padding: 17px 32px; border-radius: 999px; font-size: 17px; transition: transform .15s, background .15s, box-shadow .15s; box-shadow: 0 8px 24px rgba(78,107,94,.25); border: 0; cursor: pointer; }
+  .btn:hover { background: #3F594D; transform: translateY(-2px); box-shadow: 0 12px 28px rgba(78,107,94,.32); }
+  .btn .price { opacity: .85; font-weight: 600; border-left: 1px solid rgba(255,255,255,.35); padding-left: 10px; }
+  .btn.small { padding: 10px 20px; font-size: 15px; box-shadow: none; }
+  .assure { font-size: 14px; color: var(--muted); margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .assure span::before { content: "✓ "; color: var(--sage); font-weight: 800; }
+
+  /* nav */
+  nav { position: sticky; top: 0; z-index: 20; background: rgba(251,247,242,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+  .brand { font-family: var(--script); font-size: 34px; color: var(--rose); text-decoration: none; line-height: 1; }
+
+  /* hero */
+  .hero { background: linear-gradient(180deg, var(--blush) 0%, var(--cream) 100%); padding: 80px 0 100px; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: center; }
+  .hero h1 { font-size: clamp(44px, 6vw, 72px); line-height: 1.02; }
+  .hero h1 em { color: var(--deep); }
+  .hero .lead { margin: 22px 0 32px; max-width: 540px; }
+  .mock { position: relative; justify-self: center; width: min(400px, 82vw); aspect-ratio: 8.5/11; }
+  .mock img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+  .mock .back { transform: rotate(7deg) translate(36px, 10px); box-shadow: 0 20px 50px rgba(62,52,64,.18); }
+  .mock .front { transform: rotate(-3deg); box-shadow: 0 30px 70px rgba(62,52,64,.28), 0 2px 0 rgba(0,0,0,.04); }
+  .mock .tag { position: absolute; z-index: 3; bottom: -18px; left: -26px; background: #fff; border-radius: 16px; padding: 12px 18px; box-shadow: 0 12px 30px rgba(62,52,64,.15); font-size: 14px; line-height: 1.35; }
+  .mock .tag b { display: block; font-family: var(--serif); font-size: 22px; color: var(--deep); }
+
+  /* familiar */
+  .familiar ul { list-style: none; padding: 0; margin: 36px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .familiar li { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px 20px 54px; position: relative; font-size: 16.5px; }
+  .familiar li::before { content: ""; position: absolute; left: 22px; top: 25px; width: 14px; height: 14px; border-radius: 0 50% 0 50%; background: var(--rose); opacity: .8; }
+  .familiar .after { margin-top: 40px; font-family: var(--serif); font-size: 28px; text-align: center; color: var(--deep); }
+
+  /* stats */
+  .stats { background: var(--deep); color: #fff; padding: 72px 0; }
+  .stats .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; text-align: center; }
+  .stats b { display: block; font-family: var(--serif); font-size: 64px; font-weight: 500; line-height: 1; color: #F2D9D3; }
+  .stats p { margin: 10px auto 0; max-width: 280px; opacity: .92; }
+  .stats .src { margin-top: 36px; font-size: 12.5px; opacity: .65; text-align: center; }
+  .stats .src a { color: #fff; }
+
+  /* letter excerpt */
+  .excerpt { background: var(--blush); }
+  .paper { background: #fffaf7; border-radius: 6px; padding: 56px 64px; box-shadow: 0 24px 60px rgba(62,52,64,.10); position: relative; }
+  .paper .salute { font-family: var(--script); font-size: 52px; color: var(--rose); line-height: 1; margin-bottom: 18px; }
+  .paper p { font-family: var(--letter); font-style: italic; font-size: 19px; line-height: 1.8; margin: 0 0 16px; }
+  .paper .sign { font-family: var(--script); font-size: 40px; color: var(--deep); margin-top: 10px; }
+  .paper .fade { position: absolute; left: 0; right: 0; bottom: 0; height: 120px; background: linear-gradient(transparent, #fffaf7); border-radius: 0 0 6px 6px; }
+
+  /* inside */
+  .chapters { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 40px; margin-top: 40px; }
+  .ch { display: flex; gap: 18px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .ch .n { font-family: var(--serif); font-style: italic; color: var(--rose); font-size: 20px; min-width: 64px; }
+  .ch h3 { font-size: 22px; margin-bottom: 4px; }
+  .ch p { margin: 0; font-size: 15.5px; color: var(--muted); }
+  .includes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 56px; }
+  .inc { background: var(--sage-lt); border-radius: 18px; padding: 26px 22px; }
+  .inc .ic { font-family: var(--serif); font-size: 40px; color: var(--deep); line-height: 1; }
+  .inc h3 { font-size: 21px; margin: 10px 0 6px; }
+  .inc p { margin: 0; font-size: 15px; color: #4F5B55; }
+
+  /* peek */
+  .peek { background: #fff; }
+  .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 44px; }
+  .gallery a { display: block; border-radius: 6px; overflow: hidden; box-shadow: 0 10px 30px rgba(62,52,64,.12); transition: transform .2s; background: var(--cream); }
+  .gallery a:hover { transform: translateY(-4px) rotate(-.5deg); }
+  .gallery figcaption { font-size: 13.5px; color: var(--muted); text-align: center; margin-top: 10px; }
+
+  /* for / not */
+  .fit { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 40px; }
+  .fit .card { border-radius: 20px; padding: 34px; }
+  .fit .yes { background: var(--blush); }
+  .fit .no { background: #fff; border: 1px solid var(--line); }
+  .fit ul { padding-left: 20px; margin: 14px 0 0; }
+  .fit li { margin-bottom: 8px; }
+
+  /* gift */
+  .gift { background: var(--sage-lt); }
+  .gift .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: center; }
+  .gift img { border-radius: 6px; box-shadow: 0 24px 60px rgba(62,52,64,.18); transform: rotate(-2deg); max-width: 360px; margin: 0 auto; }
+
+  /* price */
+  .pricebox { background: #fff; border-radius: 28px; padding: 52px; box-shadow: 0 30px 80px rgba(62,52,64,.12); display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: center; border: 1px solid var(--line); }
+  .pricebox .amount { font-family: var(--serif); font-size: 84px; line-height: 1; color: var(--deep); }
+  .pricebox .amount small { font-size: 22px; color: var(--muted); font-style: italic; }
+  .pricebox ul { list-style: none; padding: 0; margin: 0 0 28px; }
+  .pricebox li { padding: 8px 0 8px 32px; position: relative; border-bottom: 1px dashed var(--line); }
+  .pricebox li::before { content: "✓"; position: absolute; left: 4px; color: var(--sage); font-weight: 800; }
+
+  /* faq */
+  details { border-bottom: 1px solid var(--line); padding: 20px 0; }
+  summary { cursor: pointer; font-family: var(--serif); font-size: 23px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 20px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--rose); font-size: 28px; line-height: 1; transition: transform .2s; }
+  details[open] summary::after { transform: rotate(45deg); }
+  details p { margin: 12px 0 0; color: var(--muted); }
+
+  /* closing + footer */
+  .closing { background: var(--blush-2); text-align: center; }
+  .closing .script { font-family: var(--script); font-size: clamp(48px, 7vw, 76px); color: var(--rose); line-height: 1; }
+  footer { background: var(--ink); color: #D9CFD4; font-size: 14px; padding: 48px 0; }
+  footer .brand { color: #F2D9D3; }
+  footer p { max-width: 760px; }
+  footer a { color: #F2D9D3; }
+
+  .sprig { color: var(--sage); width: 56px; height: 92px; margin: 0 auto 18px; display: block; }
+
+  /* mobile buy bar */
+  .buybar { display: none; }
+
+  @media (max-width: 900px) {
+    section { padding: 72px 0; }
+    .hero { padding: 48px 0 80px; }
+    .hero .wrap, .gift .wrap, .pricebox { grid-template-columns: 1fr; gap: 48px; }
+    .hero .mock { order: -1; width: min(300px, 72vw); }
+    .familiar ul, .chapters, .fit { grid-template-columns: 1fr; }
+    .stats .grid { grid-template-columns: 1fr; gap: 32px; }
+    .includes, .gallery { grid-template-columns: 1fr 1fr; }
+    .paper { padding: 40px 26px; }
+    .paper p { font-size: 17px; }
+    .pricebox { padding: 36px 26px; text-align: center; }
+    .pricebox ul { text-align: left; }
+    .gift img { max-width: 260px; }
+    nav .btn.small { display: none; }
+    .buybar { display: flex; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 30; justify-content: center; transform: translateY(140%); transition: transform .3s; }
+    .buybar.show { transform: none; }
+    .buybar .btn { width: 100%; justify-content: center; }
+    body { padding-bottom: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ========== SHOP SETTINGS: edit these three lines ========== -->
+<script>
+  window.SHOP = {
+    checkoutUrl: "https://selar.com/3397i118h1",   // your Selar product link
+    price: "$19",
+    contactEmail: "stuccord14@gmail.com"           // shown in the FAQ and footer
+  };
+</script>
+<!-- =========================================================== -->
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="brand">Dear You</a>
+    <a href="#buy" class="btn small buy">Get the PDF · <span class="js-price">$19</span></a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">A gentle companion for menopause</span>
+      <h1>You're not imagining it.<br><em>And you're not alone.</em></h1>
+      <p class="lead">Heartfelt letters, plain-language explanations and practical tools for every woman who has felt unprepared, unheard, or unlike herself in the middle of the change.</p>
+      <a href="#buy" class="btn buy">Get your copy <span class="price js-price">$19</span></a>
+      <div class="assure"><span>Instant PDF download</span><span>56 beautiful pages</span><span>Read on any device or print</span></div>
+    </div>
+    <div class="mock">
+      <img class="back" src="images/letter.jpg" alt="An inside page showing a heartfelt letter">
+      <img class="front" src="images/cover.jpg" alt="Cover of Dear You, in the Middle of the Change">
+      <div class="tag"><b>11 letters</b>+ 20 pages of tools</div>
+    </div>
+  </div>
+</header>
+
+<!-- FAMILIAR -->
+<section class="familiar">
+  <div class="wrap narrow">
+    <div class="center">
+      <span class="eyebrow">Does this sound familiar?</span>
+      <h2>Somewhere along the way, something shifted.</h2>
+    </div>
+    <ul>
+      <li>You wake at 3 a.m., too hot, then too cold, then wide awake with your thoughts.</li>
+      <li>You lose a word mid-sentence and quietly wonder if something is really wrong.</li>
+      <li>Small things set off a wave of anger or tears that you don't recognize.</li>
+      <li>You look in the mirror a little longer, searching for the woman you used to be.</li>
+      <li>You've been told it's "just stress," or "just your age," and sent on your way.</li>
+      <li>You want to explain it to the people you love, but can't find the words.</li>
+    </ul>
+    <p class="after">None of this means you're failing. Your body is in the middle of one of the biggest changes it will ever go through, and nobody handed you a map.</p>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="grid">
+      <div><b>7 in 10</b><p>women say they were unprepared for how disruptive their symptoms would be</p></div>
+      <div><b>2 in 5</b><p>women who seek help for menopause symptoms say they felt dismissed or not taken seriously</p></div>
+      <div><b>80%+</b><p>of midlife women with symptoms in a Mayo Clinic study never sought care at all</p></div>
+    </div>
+    <p class="src">Sources: <a href="https://www.foodnavigator-usa.com/Article/2025/08/05/menopause-survey-looks-at-lack-of-knowledge-support-and-the-opportunities-they-present" target="_blank" rel="noopener">Bonafide State of Menopause survey, 2025</a> · <a href="https://www.startribune.com/menopause-symptoms-women-health-care-medical-gaslighting/601517261" target="_blank" rel="noopener">Star Tribune, 2025</a> · <a href="https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-study-finds-majority-of-midlife-women-with-menopause-symptoms-do-not-seek-care" target="_blank" rel="noopener">Mayo Clinic</a></p>
+  </div>
+</section>
+
+<!-- EXCERPT -->
+<section class="excerpt">
+  <div class="wrap narrow">
+    <div class="center" style="margin-bottom:40px">
+      <span class="eyebrow">Read the first letter</span>
+      <h2>Written for the moments you need it most</h2>
+    </div>
+    <div class="paper">
+      <div class="salute">Dear You,</div>
+      <p>You might be reading this on your phone with the bathroom door locked, because it's the one room in the house where nobody comes looking for you. Or in bed with the fan on, at an hour you'd rather not be awake.</p>
+      <p>Wherever you are, I want to start with the thing that matters most.</p>
+      <p>What's happening to you is real.</p>
+      <p>The night sweats are real. So is the word that vanished halfway through a sentence at work, the fury over a cupboard door, the tears in the parking lot, and the morning you looked in the mirror and thought, quietly, <em>who is that?</em>…</p>
+      <div class="fade"></div>
+    </div>
+  </div>
+</section>
+
+<!-- INSIDE -->
+<section id="inside">
+  <div class="wrap">
+    <div class="center narrow">
+      <span class="eyebrow">What's inside</span>
+      <h2>Ten chapters. One gentle hand to hold.</h2>
+      <p class="lead">Each chapter opens with a letter, gently explains what's happening, and gives you a page that's yours to fill.</p>
+    </div>
+    <div class="chapters">
+      <div class="ch"><span class="n">One</span><div><h3>You are not imagining this</h3><p>The stages of menopause, explained simply, plus the checklist of "things I thought were just me."</p></div></div>
+      <div class="ch"><span class="n">Two</span><div><h3>To the woman who doesn't recognize her reflection</h3><p>On identity, quiet grief and the feeling of disappearing.</p></div></div>
+      <div class="ch"><span class="n">Three</span><div><h3>For the nights you can't sleep</h3><p>Hot flashes, night sweats and a comfort plan for 3 a.m.</p></div></div>
+      <div class="ch"><span class="n">Four</span><div><h3>When your mind feels foggy</h3><p>What brain fog is, and the reassuring truth about what it isn't.</p></div></div>
+      <div class="ch"><span class="n">Five</span><div><h3>For the tears, the anxiety, and the rage</h3><p>Why feelings arrive bigger and faster, and what helps.</p></div></div>
+      <div class="ch"><span class="n">Six</span><div><h3>About the things no one talks about</h3><p>Intimacy, desire and the body's quieter changes, with gentle words to open the conversation.</p></div></div>
+      <div class="ch"><span class="n">Seven</span><div><h3>Before you walk into the doctor's office</h3><p>A prep sheet, questions to ask and word-for-word scripts so you're truly heard.</p></div></div>
+      <div class="ch"><span class="n">Eight</span><div><h3>For the people who love you</h3><p>A ready-made letter to hand to your partner, children or friends, plus words for work.</p></div></div>
+      <div class="ch"><span class="n">Nine</span><div><h3>On caring for your body, gently</h3><p>Bones, heart, movement and nourishment, framed as care, not fixing.</p></div></div>
+      <div class="ch"><span class="n">Ten</span><div><h3>Who you are becoming</h3><p>A closing letter about the other side, and a letter to your future self.</p></div></div>
+    </div>
+    <div class="includes">
+      <div class="inc"><div class="ic">11</div><h3>Heartfelt letters</h3><p>For sleepless nights, foggy days, hard moments and fresh starts.</p></div>
+      <div class="inc"><div class="ic">10</div><h3>Gentle chapters</h3><p>Plain-language guidance drawn from trusted sources like The Menopause Society and the NHS.</p></div>
+      <div class="inc"><div class="ic">30</div><h3>Day tracker</h3><p>Symptom &amp; mood tracker, plus a monthly overview and doctor log.</p></div>
+      <div class="inc"><div class="ic">12</div><h3>Affirmation cards</h3><p>To cut out and keep by your mirror, bed or desk.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PEEK -->
+<section class="peek">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Take a peek inside</span>
+      <h2>Made to be kept, written in, and returned to</h2>
+    </div>
+    <div class="gallery">
+      <figure style="margin:0"><a href="images/checklist.jpg" target="_blank"><img src="images/checklist.jpg" alt="Symptom checklist page" loading="lazy"></a><figcaption>"Things I thought were just me"</figcaption></figure>
+      <figure style="margin:0"><a href="images/appointment.jpg" target="_blank"><img src="images/appointment.jpg" alt="Appointment prep sheet" loading="lazy"></a><figcaption>Doctor appointment prep sheet</figcaption></figure>
+      <figure style="margin:0"><a href="images/tracker.jpg" target="_blank"><img src="images/tracker.jpg" alt="Symptom and mood tracker" loading="lazy"></a><figcaption>30-day symptom &amp; mood tracker</figcaption></figure>
+      <figure style="margin:0"><a href="images/cards.jpg" target="_blank"><img src="images/cards.jpg" alt="Affirmation cards" loading="lazy"></a><figcaption>Cut-out affirmation cards</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FIT -->
+<section>
+  <div class="wrap narrow">
+    <div class="center">
+      <span class="eyebrow">Is it right for you?</span>
+      <h2>Made with honesty and care</h2>
+    </div>
+    <div class="fit">
+      <div class="card yes">
+        <h3>This is for you if…</h3>
+        <ul>
+          <li>You're in perimenopause, menopause or beyond, or think you might be</li>
+          <li>You've felt confused, alone or brushed off</li>
+          <li>You want comfort <em>and</em> practical help in one place</li>
+          <li>You'd like to walk into your next appointment prepared</li>
+          <li>You want the people you love to understand</li>
+        </ul>
+      </div>
+      <div class="card no">
+        <h3>What it isn't</h3>
+        <ul>
+          <li>It's not medical advice, and it never tells you which treatment to take</li>
+          <li>It's not a replacement for your doctor. It helps you get more from them</li>
+          <li>It's not a "miracle fix" or a diet plan</li>
+          <li>It's not fear-based. It's warm, calm and honest</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GIFT -->
+<section class="gift">
+  <div class="wrap">
+    <img src="images/handout.jpg" alt="A letter to hand to someone you love" loading="lazy">
+    <div>
+      <span class="eyebrow">Buying for someone you love?</span>
+      <h2>A gift that says "I see you"</h2>
+      <p class="lead">For a mother, sister, wife or friend who's been quietly struggling.</p>
+      <p>Sometimes the kindest thing you can give is the message that she isn't alone. Because it's a digital download, you can send it today. Just forward the download email or print it beautifully at home.</p>
+      <a href="#buy" class="btn buy">Give the gift <span class="price js-price">$19</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section id="buy">
+  <div class="wrap" style="max-width:980px">
+    <div class="pricebox">
+      <div class="center">
+        <svg class="sprig" viewBox="0 0 120 200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M60 196 C 59 150, 57 100, 62 8"/><path d="M59.5 162 C 40 152, 27 137, 22 116 C 41 120, 55 136, 59.5 162Z"/><path d="M59 132 C 79 122, 92 105, 97 86 C 78 90, 63 106, 59 132Z"/><path d="M60 101 C 43 91, 34 75, 32 56 C 49 62, 58 78, 60 101Z"/><path d="M61 72 C 76 62, 85 47, 87 31 C 72 37, 63 51, 61 72Z"/><path d="M62 42 C 54 34, 51 22, 54 11 C 62 17, 65 29, 62 42Z"/></svg>
+        <div class="amount js-price">$19</div>
+        <p style="margin:8px 0 0;color:var(--muted)">one-time · instant download</p>
+      </div>
+      <div>
+        <h3 style="font-size:30px;margin-bottom:16px">Dear You, in the Middle of the Change</h3>
+        <ul>
+          <li>56-page beautifully designed PDF</li>
+          <li>11 heartfelt letters for the hardest moments</li>
+          <li>10 chapters of gentle, plain-language guidance</li>
+          <li>Doctor prep sheet &amp; word-for-word scripts</li>
+          <li>A letter to hand to the people you love</li>
+          <li>30-day tracker, monthly overview &amp; doctor log</li>
+          <li>12 printable affirmation cards</li>
+        </ul>
+        <a href="#buy" class="btn buy" style="width:100%;justify-content:center">Get instant access <span class="price js-price">$19</span></a>
+        <div class="assure" style="justify-content:center"><span>Secure checkout</span><span>Download link sent by email</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:24px">
+  <div class="wrap narrow">
+    <div class="center"><span class="eyebrow">Questions</span><h2>Good to know</h2></div>
+    <details><summary>How will I receive it?</summary><p>Right after checkout you'll get a download link on screen and by email. The PDF is yours to keep forever.</p></details>
+    <details><summary>Can I read it on my phone or print it?</summary><p>Both. It's designed in US Letter size, so it prints beautifully at home (A4 works too) and reads comfortably on a phone, tablet or computer. Print the toolkit pages as many times as you need.</p></details>
+    <details><summary>Is this medical advice?</summary><p>No. It's written to comfort, inform and help you prepare, using information from trusted sources such as The Menopause Society, the NHS and the US Office on Women's Health. It never tells you which treatment to take. Please always talk to your own doctor about your care.</p></details>
+    <details><summary>I'm not sure if I'm in perimenopause yet. Is it still for me?</summary><p>Yes. Many women find it most helpful right at the beginning, when things first start to feel "off." Chapter One and the symptom checklist can help you make sense of what you're noticing and talk to your doctor about it.</p></details>
+    <details><summary>Is it a physical book?</summary><p>No, it's a digital PDF download, so nothing will be shipped. You're welcome to print it for your own use.</p></details>
+    <details><summary>What if I have a problem with my download?</summary><p class="js-contact">Just reply to your order email and we'll help you right away.</p></details>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing">
+  <div class="wrap narrow">
+    <div class="script">You are still you.</div>
+    <p class="lead" style="margin:18px auto 30px;max-width:560px">You are still here. And you don't have to do this alone.</p>
+    <a href="#buy" class="btn buy">Get your copy <span class="price js-price">$19</span></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#" class="brand">Dear You</a>
+    <p style="margin-top:16px"><strong>Health disclaimer:</strong> This product is for general information and emotional support only. It is not medical advice and is not a substitute for diagnosis or treatment by a qualified health professional. Always talk to your doctor before making decisions about your health. If you are in crisis, call or text 988 (US), call Samaritans on 116 123 (UK &amp; Ireland), or contact your local emergency number.</p>
+    <p>© <span id="yr">2026</span> Dear You Press. All rights reserved. <span class="js-contact-foot"></span></p>
+  </div>
+</footer>
+
+<div class="buybar"><a href="#buy" class="btn buy">Get your copy · <span class="js-price">$19</span></a></div>
+
+<script>
+  (function () {
+    var S = window.SHOP || {};
+    document.querySelectorAll('.js-price').forEach(function (el) { el.textContent = S.price || el.textContent; });
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // Checkout buttons: go to the checkout link once it's set; until then, scroll to the price box.
+    if (S.checkoutUrl) {
+      document.querySelectorAll('a.buy').forEach(function (a) { a.href = S.checkoutUrl; a.rel = 'noopener'; });
+    } else {
+      var priceBtn = document.querySelector('#buy a.buy');
+      if (priceBtn) priceBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        alert('Checkout is coming soon. (Shop owner: add your checkout link in SHOP settings at the top of index.html.)');
+      });
+    }
+
+    if (S.contactEmail) {
+      var mail = '<a href="mailto:' + S.contactEmail + '">' + S.contactEmail + '</a>';
+      document.querySelector('.js-contact').innerHTML = 'Email ' + mail + ' and we\'ll help you right away.';
+      document.querySelector('.js-contact-foot').innerHTML = 'Contact: ' + mail;
+    }
+
+    // Mobile: show a sticky buy bar after the hero, hide it near the price box.
+    var bar = document.querySelector('.buybar'), hero = document.querySelector('.hero'), buy = document.getElementById('buy');
+    function onScroll() {
+      var pastHero = hero.getBoundingClientRect().bottom < 0;
+      var r = buy.getBoundingClientRect(), atPrice = r.top < innerHeight && r.bottom > 0;
+      bar.classList.toggle('show', pastHero && !atPrice);
+    }
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# ------------------------------------------------------------------
+# This repository is PUBLIC. It holds only the sales website.
+# The paid PDF and the book's full text must never be committed here.
+# ------------------------------------------------------------------
+*.pdf
+pdf-source/
+01-research-and-outline.md
+website/images/explained.jpg
+
+# local tools and settings
+.claude/
+__pycache__/
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
